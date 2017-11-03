@@ -5,5 +5,5 @@
 
 
 # Classes
-The _Client_ class
-The _Reader_ class
+* [The Client class](https://github.com/JuhaVuorenalho/HangBroClient/wiki/The-'Client'-class)
+* The _Reader_ class
