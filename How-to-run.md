@@ -1,5 +1,7 @@
 Start by cloning the Client and Server repositories from Github: 
+
 Client: https://github.com/JuhaVuorenalho/HangBroClient.git
+
 Server: 
 
 In order the run the program, the Windows command prompt must be used. The program can be run either locally or with separate computers. In this example the steps are described the way a developer could test it. 
