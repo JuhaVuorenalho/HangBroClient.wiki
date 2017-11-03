@@ -5,8 +5,9 @@ In order the run the program, the Windows command prompt must be used. Depending
 The steps:
 
 1. Open two separate command prompts by typing "cmd" to the Windows Search bar
-2. Navigate to the bin folder inside the folder where you have cloned the Github project
-3. Type 
+2. In the command prompt, navigate to the bin folder inside the folder where you have cloned the Github project by using command "cd ...\User\HangBroClient\bin"
+3. Start the Server by writing "_java Server_"
+4. In the second command prompt repeat the step 2., then start the client by writing "_java Client_"
 
 
 
