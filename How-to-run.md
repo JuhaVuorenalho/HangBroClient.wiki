@@ -1,1 +1,1 @@
-How to run
+In order the run the program, the Windows command prompt must be used.  
