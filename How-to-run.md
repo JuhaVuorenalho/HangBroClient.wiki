@@ -5,14 +5,26 @@ In order the run the program, the Windows command prompt must be used. Depending
 The steps:
 
 1. Open two separate command prompts by typing "**_cmd_**" to the Windows Search bar
-2. In the command prompt, navigate to the bin folder inside the folder where you have cloned the Github project by using command "_**cd ...\User\HangBroClient\bin**_"
+2. In the command prompt, navigate to the bin folder inside the folder where you have cloned the Github project by using command "_**cd ...\User\HangBro\bin**_"
 3. Start the Server by typing"_**java Server**_"
+
 ![](http://i63.tinypic.com/2cz7qy8.png)
 
-The Server returns the user's IP address, which is needed by the client to connect to the server. The Server is listening for the incoming sockets
+The Server returns the user's IP address, which is needed by the client to connect to the server. The Server is listening for any incoming sockets
 
 4. In the second command prompt repeat the step 2., then start the client by typing "_**java Client**_"
+
 ![](http://i64.tinypic.com/r2uu5c.png)
+
+5. In the Client prompt, type "_**connect**_" to connect to the server. 
+
+![](http://i67.tinypic.com/2h72iw4.png)
+
+6. Type the IP address that you received in the Server prompt
+
+![](http://i63.tinypic.com/fbjr50.png)
+
+
 
 
 
