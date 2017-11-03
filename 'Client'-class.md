@@ -5,11 +5,11 @@ Each Client represents a user that can join the server, and therfore the game.
 *  Welcomes the user to the game at directs them connect a game. 
 *  Connects the user to the server. 
 *  Sends user input to the server. 
-* *  Connect 
-* *  IP adress
-* *  Nickname
-* *  Start
-* *  All letters the user submits. 
+**  Connect 
+**  IP adress
+**  Nickname
+**  Start
+**  All letters the user submits. 
 *  Receives input from the server
 * * * *   
  
