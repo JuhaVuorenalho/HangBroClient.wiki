@@ -30,7 +30,7 @@ The server prints out the IP of each connected client.
 
 ![](http://i64.tinypic.com/29w4dis.png)
 
-**7.** Enter a user name. Once entered, he will enter the loung and all the clients in the lounge will be displayed. 
+**7.** Enter a user name. Once entered, you will enter the loung and all the clients in the lounge will be displayed. 
 
 ![](http://i67.tinypic.com/ddgj2b.png)
 
@@ -46,7 +46,7 @@ The server keeps listening for the start command to start the game and also exit
 
 ![](http://i66.tinypic.com/s3272b.png)
 
-**8.** Start the game by typing "_**start**_" when all the wanted players have joined. 
+**8.** Start the game by typing "_**start**_" when all the players have joined. 
 
 ![](http://i66.tinypic.com/20pxxfb.png)
 
