@@ -20,11 +20,11 @@ The Server returns the user's IP address, which is needed by the client to conne
 
 ![](http://i67.tinypic.com/2h72iw4.png)
 
-6. Type the IP address that you received in the Server's command prompt
+6. Type the IP address that you received in the Server's command prompt.
 
 ![](http://i63.tinypic.com/fbjr50.png)
 
-The server prints out the IP of each connected client
+The server prints out the IP of each connected client.
 
 ![](http://i64.tinypic.com/29w4dis.png)
 
@@ -32,7 +32,7 @@ The server prints out the IP of each connected client
 
 ![](http://i67.tinypic.com/ddgj2b.png)
 
-The lounge
+The lounge.
 
 ![](http://i67.tinypic.com/5akef6.png)
 
