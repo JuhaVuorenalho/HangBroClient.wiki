@@ -6,7 +6,7 @@ Each Client represents a user that can join the server, and therfore the game.
 *  Connects the user to the server. 
 *  Sends user input to the server. 
 * *  Connect 
-* *  IP adress
+* *  IP address
 * *  Nickname
 * *  Start
 * *  All letters the user submits. 
