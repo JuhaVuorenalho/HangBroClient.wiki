@@ -1,6 +1,6 @@
 Each Client represents a user that can join the server, and therfore the game. 
 
-# Responsabilities
+# Responsibilities
 *  Connects the user to the gameLounge.
 *  Welcomes the user to the game at directs them connect a game. 
 *  Connects the user to the server. 
