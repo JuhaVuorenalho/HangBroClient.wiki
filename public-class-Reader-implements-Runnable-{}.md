@@ -4,5 +4,5 @@ Description of class
 -
 -
 # Functions
-public void run() {}
-public void protocolDecoder(String protoInput) {}
+## public void run() {}
+## public void protocolDecoder(String protoInput) {}
