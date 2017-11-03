@@ -13,7 +13,7 @@ The purpose of the Reader class is to receive input from the server and either p
 
 ## protocolDecoder
 * runs when input has been received from the server.
-* Process the string
+* Process the string in a Switch case: 
 * * If it is "*" then it prints the string from Server.
 * * If it is "->" then it prints the string from server. 
 * * If it is "gameLoungeRunning is false" then it ends the game. 
