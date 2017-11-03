@@ -56,7 +56,7 @@ If the guess is incorrect, the player lives get's deducted.
 
 If the number of lives reaches 0, the player is returned to the game lounge. 
 
-![](http://i63.tinypic.com/1or67b.png)
+![](http://i65.tinypic.com/sxdloi.png)
 
 
 
