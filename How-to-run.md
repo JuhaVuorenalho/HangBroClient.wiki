@@ -8,7 +8,7 @@ The steps:
 2. In the command prompt, navigate to the bin folder inside the folder where you have cloned the Github project by using command "_**cd ...\User\HangBro\bin**_"
 3. Start the Server by typing"_**java Server**_"
 
-![](http://i63.tinypic.com/2cz7qy8.png)
+![](http://i65.tinypic.com/11wdi7o.png)
 
 The Server returns the user's IP address, which is needed by the client to connect to the server. The Server is listening for any incoming sockets
 
@@ -20,11 +20,27 @@ The Server returns the user's IP address, which is needed by the client to conne
 
 ![](http://i67.tinypic.com/2h72iw4.png)
 
-6. Type the IP address that you received in the Server prompt
+6. Type the IP address that you received in the Server's command prompt
 
 ![](http://i63.tinypic.com/fbjr50.png)
 
+The server prints out the IP of each connected client
 
+![](http://i64.tinypic.com/29w4dis.png)
+
+The client is asked to enter a user name. Once entered, he will enter the loung and all the clients in the lounge will be displayed. 
+
+![](http://i67.tinypic.com/ddgj2b.png)
+
+The lounge
+
+![](http://i67.tinypic.com/5akef6.png)
+
+The Server prints out the connected Clients' IP address and username.
+
+![](http://i68.tinypic.com/2lmrw9c.png)
+
+Start the game by typing "_**start**_"
 
 
 
